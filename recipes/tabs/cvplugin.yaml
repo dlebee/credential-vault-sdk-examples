@@ -1,0 +1,17 @@
+manifest: 1
+id: recipe-tabs
+name: Tabs
+version: "0.1.0"
+protocol: cv.plugin.v1
+author: Example
+repository: github.com/example/cv-recipe-tabs
+description: Tabs in the component set
+license: Apache-2.0
+
+daemons:
+  reciped: {}
+
+assets:
+  plugin.wasm: "sha256:…"
+  reciped-linux-arm64: "sha256:…"
+  reciped-linux-amd64: "sha256:…"

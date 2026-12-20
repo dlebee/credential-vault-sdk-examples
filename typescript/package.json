@@ -1,0 +1,14 @@
+{
+  "name": "cv-starter-ts",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Starter plugin.wasm in TypeScript",
+  "devDependencies": {
+    "@extism/js-pdk": "1.1.1",
+    "esbuild": "0.25.12",
+    "typescript": "5.8.3"
+  },
+  "dependencies": {
+    "binaryen": "132.0.0"
+  }
+}

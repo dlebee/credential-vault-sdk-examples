@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "lib": [],
+    "types": ["@extism/js-pdk"],
+    "noEmit": true,
+    "strict": true
+  },
+  "include": ["src/**/*"]
+}

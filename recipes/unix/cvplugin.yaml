@@ -1,0 +1,20 @@
+manifest: 1
+id: recipe-unix
+name: Unix channel
+version: "0.1.0"
+protocol: cv.plugin.v1
+author: Example
+repository: github.com/example/cv-recipe-unix
+description: A unix socket channel on the Mac
+license: Apache-2.0
+
+daemons:
+  reciped:
+    channels:
+      echo:
+        type: unix
+
+assets:
+  plugin.wasm: "sha256:…"
+  reciped-linux-arm64: "sha256:…"
+  reciped-linux-amd64: "sha256:…"

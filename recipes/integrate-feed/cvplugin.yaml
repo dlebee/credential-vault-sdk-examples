@@ -1,0 +1,25 @@
+manifest: 1
+id: recipe-feed
+name: Feed
+version: "0.1.0"
+protocol: cv.plugin.v1
+author: Example
+repository: github.com/example/cv-recipe-feed
+description: Provides items to Board through an integration
+license: Apache-2.0
+
+daemons:
+  reciped: {}                  # a provider runs exactly one daemon
+
+# Feed answers Board's v1/items. The key is Board's id, name its namespace.
+integrations:
+  provides:
+    recipe-board:
+      name: example/recipe-board
+      calls:
+        - v1/items
+
+assets:
+  plugin.wasm: "sha256:…"
+  reciped-linux-arm64: "sha256:…"
+  reciped-linux-amd64: "sha256:…"

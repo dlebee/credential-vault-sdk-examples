@@ -1,0 +1,21 @@
+manifest: 1
+id: recipe-tcp-tls
+name: TCP TLS
+version: "0.1.0"
+protocol: cv.plugin.v1
+author: Example
+repository: github.com/example/cv-recipe-tcp-tls
+description: A TCP channel wrapped in TLS with client certificates
+license: Apache-2.0
+
+daemons:
+  reciped:
+    channels:
+      api:
+        type: tcp
+        tls: true
+
+assets:
+  plugin.wasm: "sha256:…"
+  reciped-linux-arm64: "sha256:…"
+  reciped-linux-amd64: "sha256:…"

@@ -1,0 +1,25 @@
+manifest: 1
+id: recipe-add-tool
+name: Add tool
+version: "0.1.0"
+protocol: cv.plugin.v1
+author: Example
+repository: github.com/example/cv-recipe-add-tool
+description: Add an optional tool from the tab
+license: Apache-2.0
+
+tools:
+  helper:
+    version: "1.0.0"
+    url: "https://example.com/helper-1.0.0"
+    sha256: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    optional: true
+    description: Optional helper you add from this tab
+
+daemons:
+  reciped: {}
+
+assets:
+  plugin.wasm: "sha256:…"
+  reciped-linux-arm64: "sha256:…"
+  reciped-linux-amd64: "sha256:…"

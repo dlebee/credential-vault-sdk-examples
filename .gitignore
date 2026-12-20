@@ -1,0 +1,21 @@
+# Build output
+**/dist/
+**/target/
+**/*.wasm
+
+# Downloaded compilers and npm packages (see typescript/Makefile)
+/tools/
+**/tools/
+**/node_modules/
+
+# Test caches
+**/.cache/
+
+# TypeScript bundle
+**/build/
+
+# Editor
+.DS_Store
+
+# Private task notes
+.cv-task/

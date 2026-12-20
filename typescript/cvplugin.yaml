@@ -1,0 +1,39 @@
+# Source manifest. Asset digests stay as placeholders until `make dist`
+# writes the real hashes into dist/cvplugin.yaml.
+manifest: 1
+id: starter-ts
+name: Starter
+version: "0.1.0"
+protocol: cv.plugin.v1
+author: Example
+repository: github.com/example/cv-starter-ts
+description: Starter plugin in TypeScript; notes, a token, and an export
+license: Apache-2.0
+
+tools:
+  helper:
+    version: "1.0.0"
+    url: "https://example.com/helper-1.0.0"
+    sha256: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    optional: true
+    description: Optional helper you add from this tab
+
+daemons:
+  noted:
+    channels:
+      secret:
+        type: unix
+
+exports:
+  - notes/{{vault}}.txt
+  - notes/all.txt
+
+networkRules:
+  static:
+    - example.com:443
+  dynamic: false
+
+assets:
+  plugin.wasm: "sha256:…"
+  noted-linux-arm64: "sha256:…"
+  noted-linux-amd64: "sha256:…"
